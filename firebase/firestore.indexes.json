@@ -1,0 +1,86 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "Productos",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "historial",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "categoria",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaa",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Pedido",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "crerador",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "categoria",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaa",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Pedido",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "crerador",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "categoria",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "monto",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Productos",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "categoria",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "nombre",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "bodega",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "refcliente",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "cantidad",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}

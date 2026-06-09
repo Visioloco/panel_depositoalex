@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "449547587891",
+    "project_id": "deposito-alex",
+    "storage_bucket": "deposito-alex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449547587891:android:5c67232255ab9478caae46",
+        "android_client_info": {
+          "package_name": "com.mycompany.DepositoAlex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvY6HI3TV5n6AF16zal1IqU0sEYYTA1tg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449547587891:android:55c164e82eff01becaae46",
+        "android_client_info": {
+          "package_name": "com.mycompany.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvY6HI3TV5n6AF16zal1IqU0sEYYTA1tg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
